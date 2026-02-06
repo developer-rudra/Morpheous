@@ -1,0 +1,88 @@
+# =========================
+# Node / React
+# =========================
+
+node_modules/
+dist/
+build/
+.vite/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+.env
+.env.local
+.env.production
+.env.development
+
+# =========================
+# Python / AI Backend
+# =========================
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env.python
+venv/
+env/
+.venv/
+
+pip-log.txt
+
+# =========================
+# OS files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Editor files
+# =========================
+
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# Logs
+# =========================
+
+logs/
+*.log
+
+# =========================
+# Temporary files
+# =========================
+
+tmp/
+temp/
+
+# =========================
+# Jupyter (if used)
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+# Database files
+# =========================
+
+*.sqlite3
+*.db
+
+# =========================
+# Coverage (optional)
+# =========================
+
+coverage/
+
+# =========================
+# Misc
+# =========================
+
+*.cache
